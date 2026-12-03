@@ -123,11 +123,11 @@
             "id": 145411897,
             "language": "Mustache",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T05:48:22Z",
-            "open_issues": 90,
+            "last_commit": "2026-12-03T06:03:24Z",
+            "open_issues": 89,
             "owner": "goharbor",
             "repo": "harbor-helm",
-            "stars": 1543,
+            "stars": 1544,
             "topics": []
           },
           "first_seen": "2026-08-28T18:08:15.961Z"
@@ -144,7 +144,7 @@
             "id": 87913000,
             "language": "Shell",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T00:58:30Z",
+            "last_commit": "2026-12-03T00:30:09Z",
             "open_issues": 0,
             "owner": "openstack",
             "repo": "openstack-helm",
@@ -197,11 +197,11 @@
             "id": 1135473716,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T12:05:54Z",
-            "open_issues": 90,
+            "last_commit": "2026-12-03T05:50:01Z",
+            "open_issues": 89,
             "owner": "kubestellar",
             "repo": "console",
-            "stars": 155,
+            "stars": 156,
             "topics": []
           },
           "first_seen": "2026-08-28T18:08:15.961Z"
@@ -635,7 +635,7 @@
             "open_issues": 2,
             "owner": "datreeio",
             "repo": "helm-datree",
-            "stars": 117,
+            "stars": 116,
             "topics": [
               "helm",
               "kubernetes"
@@ -1001,11 +1001,11 @@
             "id": 147009717,
             "language": "Go",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T15:04:47Z",
-            "open_issues": 93,
+            "last_commit": "2026-12-02T06:02:35Z",
+            "open_issues": 96,
             "owner": "norwoodj",
             "repo": "helm-docs",
-            "stars": 1777,
+            "stars": 1776,
             "topics": []
           },
           "first_seen": "2026-08-28T18:08:15.961Z"
@@ -1166,11 +1166,11 @@
             "id": 159374996,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T13:11:13Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-02T22:36:10Z",
+            "open_issues": 6,
             "owner": "FairwindsOps",
             "repo": "reckoner",
-            "stars": 357,
+            "stars": 356,
             "topics": [
               "declarative",
               "fairwinds-official",
@@ -1199,7 +1199,7 @@
             "open_issues": 0,
             "owner": "Telemaco019",
             "repo": "kubesafe",
-            "stars": 345,
+            "stars": 346,
             "topics": []
           },
           "first_seen": "2026-08-28T18:08:15.961Z"
@@ -1242,11 +1242,11 @@
             "id": 1135473716,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T12:05:54Z",
-            "open_issues": 90,
+            "last_commit": "2026-12-03T05:50:01Z",
+            "open_issues": 89,
             "owner": "kubestellar",
             "repo": "console",
-            "stars": 155,
+            "stars": 156,
             "topics": []
           },
           "first_seen": "2026-08-28T18:08:15.961Z"
@@ -1428,7 +1428,7 @@
             "id": 112638589,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T23:03:05Z",
+            "last_commit": "2026-12-03T03:39:37Z",
             "open_issues": 9,
             "owner": "helm",
             "repo": "chart-testing",
@@ -1508,7 +1508,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T01:02:47.413Z",
+    "last_updated": "2026-12-03T06:07:11.020Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collaborative list of awesome helm charts and resources. PRs are welcome!",
